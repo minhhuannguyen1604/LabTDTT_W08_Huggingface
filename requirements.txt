@@ -1,0 +1,5 @@
+streamlit>=1.36,<2.0
+transformers>=4.44,<5.0
+torch>=2.2,<3.0
+# Install the CPU build of torch separately using the official selector:
+# https://pytorch.org/get-started/locally/
